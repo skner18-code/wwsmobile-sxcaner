@@ -1,0 +1,6 @@
+{
+  "name": "Android Ai studio wApp",
+  "description": "Estudio de diseño e inteligencia artificial estilo Google AI Studio y Matrix con integración directa a WhatsApp y simulador Chromium IntentHandler.java.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
