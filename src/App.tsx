@@ -12,6 +12,7 @@ import {
   Trash2,
   ExternalLink,
   Globe,
+  Mail,
   Mic,
   MicOff,
   Smartphone,
@@ -28,7 +29,7 @@ import { GiaAiPanel } from './components/GiaAiPanel';
 import { SxcanerPitchPanel } from './components/SxcanerPitchPanel';
 import { SxcanerSimulatorPanel } from './components/SxcanerSimulatorPanel';
 import { SxcanerSearchPanel } from './components/SxcanerSearchPanel';
-import { DEFAULT_PHONE, DESIGN_TEMPLATES, OFFICIAL_HOME_URL } from './data/ecosystemData';
+import { DEFAULT_PHONE, DESIGN_TEMPLATES, OFFICIAL_HOME_URL, MSN_DIGITAL_URL } from './data/ecosystemData';
 
 type WorkspaceTab = 'sxcaner-pitch' | 'gia-ai' | 'sxcaner-sim' | 'sxcaner-search';
 
@@ -511,6 +512,26 @@ export default function App() {
                         <span className="block truncate">Entrar a página principal</span>
                         <span className="block truncate font-mono text-[10px] font-medium text-[#0c2730]">
                           {OFFICIAL_HOME_URL}
+                        </span>
+                      </span>
+                    </span>
+                    <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                  </a>
+
+                  <a
+                    href={MSN_DIGITAL_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    role="menuitem"
+                    onClick={() => setMenuOpen(false)}
+                    className="flex w-full items-center justify-between gap-2.5 rounded-lg bg-[#22D3EE] px-3 py-2.5 text-left text-xs font-semibold text-[#061318] transition hover:bg-[#52e0f5]"
+                  >
+                    <span className="inline-flex min-w-0 items-center gap-2">
+                      <Mail className="h-4 w-4 shrink-0" />
+                      <span className="min-w-0">
+                        <span className="block truncate">Entrar a MSN correo digital</span>
+                        <span className="block truncate font-mono text-[10px] font-medium text-[#0c2730]">
+                          {MSN_DIGITAL_URL}
                         </span>
                       </span>
                     </span>

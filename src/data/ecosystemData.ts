@@ -26,6 +26,7 @@ export interface DesignTemplate {
 }
 
 export const OFFICIAL_HOME_URL = 'https://wwsmobile.ai.studio';
+export const MSN_DIGITAL_URL = 'https://msn-digital.ai.studio';
 export const DEFAULT_PHONE = '';
 
 export const DESIGN_TEMPLATES: DesignTemplate[] = [
